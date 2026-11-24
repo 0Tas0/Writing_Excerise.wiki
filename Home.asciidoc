@@ -1,17 +1,26 @@
-= Heading 1
+= Christmas Elves
+v1.0.0, 2026-11-24
+:doctype: book
 
-Here is my text.
 
-|===
-|Info type| What| How
-| Concept
-| Information on the feature
-| Short descriptive with illustration
+= Elve shenanigans
 
-| Task
-| Actual steps to do something
-| Summary, prerequisites, steps, Example, results, what is also good to know
-|===
+image::Baum1.png
+
+There is a little elve, +
+not two or three nor twelve. + 
+Just one but that's enough +
+to make children eyes glow up. +
+His name is Snorre and now he is back. +
+He enters the stage on reindeer-back.
+
+== Dec 1
+=== Idea
+==== Title: Welcome
+* Door prepared with garden 
+* Letter: Yippie...
+
+=== what is needed
 
 == Files 
 
