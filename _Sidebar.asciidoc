@@ -2,5 +2,5 @@
 
 * link:Home[Home]
 ** link:https://github.com/0Tas0/Writing_Excerise/wiki#dec-1[Dec1]
-** link:https://github.com/0Tas0/Writing_Excerise/wiki#dec-2[Dec2
+** link:https://github.com/0Tas0/Writing_Excerise/wiki#dec-2[Dec2]
 * link:New[New]
