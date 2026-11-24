@@ -1,15 +1,6 @@
 = Christmas Elves
 v1.0.0, 2026-11-24
 :doctype: book
-:toc: 
-:toc-placement!:
-:toclevels: 0
-:toc-title: .Tabel of Contents
-
-====
-toc::[]
-====
-
 
 
 
