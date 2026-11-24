@@ -4,10 +4,7 @@ v1.0.0, 2026-11-24
 :toc: 
 :toc-placement!:
 :toclevels: 0
-:toc-title: 
-
-[NOTE]
-.Tabel of Contents
+:toc-title: .Tabel of Contents
 
 ====
 toc::[]
