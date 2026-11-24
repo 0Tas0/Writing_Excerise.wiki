@@ -1,0 +1,5 @@
+== Navigation
+
+= link:Home[Home]
+== link:Day[Dec1]
+== link:Day[Dec2]
