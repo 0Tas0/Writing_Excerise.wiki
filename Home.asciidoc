@@ -1,0 +1,21 @@
+= Heading 1
+
+Here is my text.
+
+|===
+|Info type| What| How
+| Concept
+| Information on the feature
+| Short descriptive with illustration
+
+| Task
+| Actual steps to do something
+| Summary, prerequisites, steps, Example, results, what is also good to know
+|===
+
+== Files 
+
+## Heading 2
+### Heading 3
+
+Welcome to the Writing_Excerise wiki!
