@@ -1,11 +1,9 @@
 = Christmas Elves
 v1.0.0, 2026-11-24
 :doctype: book
-
-
-
 [discrete]
-= Elve shenanigans
+
+== Elve shenanigans
 
 There is a little elve, +
 not two or three nor twelve. + 
@@ -16,23 +14,21 @@ He enters the stage on reindeer-back.
 
 
 
-== Dec 1
+=== Dec 1
 
-=== Idea
+==== Idea
 
-==== Title: Welcome
+===== Title: Welcome
 * Door prepared with garden 
 * Letter: Yippie...
 
-=== what is needed
-
-== Files 
-
-== Dec 2
-=== Idea
-==== Title: Exploring
+==== what is needed
+'''
+=== Dec 2
+==== Idea
+===== Title: Exploring
 * ...
 * Letter: ...
 
-=== Link
+==== Link
 mailto:info@my-domain.de[Send an email]
