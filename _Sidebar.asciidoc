@@ -1,5 +1,5 @@
 == Table of Contents
 
 * link:Home[Home]
-** link:Day[Dec1]
+** link:Day[https://github.com/0Tas0/Writing_Excerise/wiki#dec-1]
 ** link:Day[Dec2]
