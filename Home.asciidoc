@@ -1,8 +1,22 @@
 = Christmas Elves
 v1.0.0, 2026-11-24
 :doctype: book
+:toc: 
+:toc-placement!:
+:toclevels: 0
+:toc-title: 
+
+[NOTE]
+.Tabel of Contents
+
+====
+toc::[]
+====
 
 
+
+
+[discrete]
 = Elve shenanigans
 
 There is a little elve, +
@@ -12,8 +26,12 @@ to make children eyes glow up. +
 His name is Snorre and now he is back. +
 He enters the stage on reindeer-back.
 
+
+
 == Dec 1
+
 === Idea
+
 ==== Title: Welcome
 * Door prepared with garden 
 * Letter: Yippie...
@@ -22,7 +40,11 @@ He enters the stage on reindeer-back.
 
 == Files 
 
-## Heading 2
-### Heading 3
+== Dec 2
+=== Idea
+==== Title: Exploring
+* ...
+* Letter: ...
 
-Welcome to the Writing_Excerise wiki!
+=== Link
+mailto:info@my-domain.de[Send an email]
